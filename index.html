@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>小满 AI Mate · 住在 Mac 桌面上的 AI 伙伴</title>
+    <meta
+      name="description"
+      content="小满是一个会和你说话、记得日常、也有自己生活的中文 AI 桌面伙伴。下载适用于 Apple 芯片 Mac 的 Apple 公证版，使用你自己的千问 API Key 开始聊天。"
+    />
+    <meta name="theme-color" content="#fcf7e9" />
+    <meta name="referrer" content="no-referrer" />
+    <meta property="og:title" content="你好呀，我是小满。" />
+    <meta
+      property="og:description"
+      content="一个会聊天、有记忆，也有自己生活的 Mac 桌面伙伴。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://codycodeagent.github.io/xiaoman-page/assets/share.jpg" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; img-src 'self' file:; script-src 'self' file:; style-src 'self' file:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <link rel="icon" href="assets/sprout.svg" />
+    <link rel="preload" href="assets/meadow.webp" as="image" />
+    <link rel="stylesheet" href="main.css" />
+    <script defer src="main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#intro">跳到正文</a>
+    <svg
+      aria-hidden="true"
+      width="0"
+      height="0"
+      class="icons"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <defs>
+        <symbol id="arrow" viewBox="0 0 24 24">
+          <path d="M6 18 18 6M6 6h12v12" />
+        </symbol>
+        <symbol id="down" viewBox="0 0 24 24">
+          <path d="M12 4v15m-6-6 6 6 6-6" />
+        </symbol>
+        <symbol id="download" viewBox="0 0 24 24">
+          <path
+            d="M12 2v13m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"
+          />
+        </symbol>
+        <symbol id="check" viewBox="0 0 24 24">
+          <path
+            d="M12 2c3 2 6 3 9 3 0 9-1 13-9 17C4 18 3 14 3 5c3 0 6-1 9-3Z"
+          />
+          <path d="m8 12 3 3 5-6" />
+        </symbol>
+        <symbol id="apple" viewBox="0 0 24 24">
+          <path
+            fill="currentColor"
+            stroke="none"
+            d="M17.4 1c.1 1.4-.6 2.8-1.4 3.7-.9 1-2.2 1.8-3.7 1.6-.2-1.4.6-2.9 1.4-3.7.9-.9 2.5-1.6 3.7-1.6Zm3.5 7.6c-3.9 2.3-3.4 7.5.7 9.1-.6 1.7-1.7 3.4-2.8 4.6-2 2.1-3.4.2-5.8.2-2.3 0-4 2-5.8-.1C2.6 17.6.6 8.8 6.8 6.8c2.4-.8 4.2.8 5.9.8 1.5 0 5.4-2.8 8.2 1Z"
+          />
+        </symbol>
+      </defs>
+    </svg>
+    <div class="cover" id="home">
+      <header class="wrap">
+        <a class="brand" href="#home"
+          ><img alt="" src="assets/sprout.svg" width="38" height="38" />小满
+          <span>AI MATE</span></a
+        >
+        <nav aria-label="主导航" id="nav">
+          <a href="#day">她的一天</a><a href="#guide">安装指南</a
+          ><a href="#faq">常见问题</a>
+        </nav>
+        <a class="history" href="https://github.com/CodyCodeAgent/xiaoman-page/releases"
+          >版本记录 <svg><use href="#arrow" /></svg
+        ></a>
+        <button
+          id="menu"
+          aria-label="菜单"
+          aria-controls="nav"
+          aria-expanded="false"
+        >
+          <span></span><span></span>
+        </button>
+      </header>
+      <main class="hero wrap" id="intro">
+        <div class="copy">
+          <p class="kicker"><span></span> 住在 Mac 桌面上的 AI 伙伴</p>
+          <h1>
+            你好呀，<br />我是<em
+              >小满<svg
+                viewBox="0 0 185 19"
+                preserveAspectRatio="none"
+                aria-hidden="true"
+              >
+                <path fill="#edbd58" d="M4 14Q85 -4 179 7L174 14Q110 6 5 18Z" />
+                <path
+                  d="M1 12Q96 -7 183 7"
+                  stroke="#dbab45"
+                  stroke-width="2"
+                  fill="none"
+                /></svg></em
+            >。
+          </h1>
+          <p class="pitch">
+            我会记得你随口说过的小事。<br />你忙的时候，我就在旁边画画、看书。
+          </p>
+          <div class="actions">
+            <a class="cta" href="https://github.com/CodyCodeAgent/xiaoman-page/releases/download/v3.2.0/AI-Mate-macOS-arm64.zip"
+              ><svg><use href="#apple" /></svg>下载 Mac 版</a
+            ><a class="text-link" href="#guide"
+              >如何安装 <svg><use href="#down" /></svg
+            ></a>
+          </div>
+          <p class="spec">v3.2.0 <i></i> macOS 14+ <i></i> Apple 芯片</p>
+          <p class="key">
+            需自备北京区千问 API Key，<a href="#cost">模型按量计费</a>
+          </p>
+        </div>
+        <div class="friend">
+          <button
+            class="hello"
+            id="pet"
+            aria-label="摸摸小满的头，看看她想说什么"
+            title="点一下，摸摸头"
+          >
+            <img
+              src="assets/hello.webp"
+              alt="小满托着腮，发梢上有一株小芽"
+              width="787"
+              height="1050"
+              fetchpriority="high"
+            />
+            <img
+              class="shy"
+              src="assets/shy.webp"
+              alt=""
+              width="787"
+              height="1050"
+            />
+            <span class="bubble" aria-live="polite"
+              ><span id="greeting">今天过得怎么样呀？</span
+              ><svg viewBox="0 0 26 26" aria-hidden="true">
+                <path
+                  d="M14 22C9 17 1 14 2 7Q5-1 13 8Q18-1 23 5C28 11 19 18 14 22Z"
+                /></svg
+            ></span>
+          </button>
+        </div>
+      </main>
+    </div>
+    <section id="day" class="day wrap">
+      <div class="section-title">
+        <p class="label">A DAY WITH XIAOMAN</p>
+        <h2>和小满一起，过一天</h2>
+      </div>
+      <div class="tabs" aria-label="切换小满的日常场景" role="group">
+        <button aria-pressed="true">早安</button
+        ><button aria-pressed="false">画画</button
+        ><button aria-pressed="false">工作</button
+        ><button aria-pressed="false">出门</button
+        ><button aria-pressed="false">听歌</button
+        ><button aria-pressed="false">读书</button
+        ><button aria-pressed="false">晚安</button>
+      </div>
+      <div class="diary" id="diary">
+        <div class="illustration">
+          <img
+            id="scene"
+            width="787"
+            height="1050"
+            loading="lazy"
+            alt="捧着茶的小满"
+            src="assets/drink.webp"
+          />
+        </div>
+        <div class="story" aria-live="polite">
+          <div class="time">
+            <span id="moment">08:20</span><span class="rule"></span
+            ><span id="topic">记忆与问候</span>
+          </div>
+          <h3 id="line">“昨晚那场雨，后来停了吗？”</h3>
+          <p id="detail">
+            你昨天说，雨下得睡不着。今天再聊起天气，小满还记得那场雨。你们说过的小事，也能在记忆册里找到。
+          </p>
+          <div class="flipper">
+            <button id="prev" aria-label="上一幕">
+              <svg><use href="#down" /></svg></button
+            ><button id="next" aria-label="下一幕">
+              <svg><use href="#down" /></svg></button
+            ><small>场景示例 · 实际对话由千问生成</small>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="install" id="guide">
+      <div class="wrap">
+        <div class="section-title">
+          <p class="label">GET STARTED</p>
+          <h2>把小满带回桌面</h2>
+        </div>
+        <ol>
+          <li>
+            <h3>下载并安装</h3>
+            <p>
+              在 Apple 芯片的 Mac 上解压 ZIP，将 AI Mate
+              拖入「应用程序」并打开。系统需为 macOS 14 或更新版本。
+            </p>
+            <a href="https://github.com/CodyCodeAgent/xiaoman-page/releases/download/v3.2.0/AI-Mate-macOS-arm64.zip"
+              >下载 v3.2.0 <svg><use href="#download" /></svg
+            ></a>
+          </li>
+          <li>
+            <h3>准备一把千问密钥</h3>
+            <p>
+              在阿里云百炼选择华北 2（北京），创建普通 API
+              Key。确认文字和实时语音模型有可用额度。
+            </p>
+            <a
+              href="https://help.aliyun.com/zh/model-studio/get-api-key"
+              rel="noreferrer"
+              target="_blank"
+              >查看百炼官方指南 <svg><use href="#arrow" /></svg
+            ></a>
+          </li>
+          <li>
+            <h3>说一句「你好」</h3>
+            <p>
+              在应用里点「填写千问 API
+              Key」，粘贴后保存。试试在聊天框打字，或点「语音通话」直接开口。
+            </p>
+            <a href="#sound"
+              >设置语音回复 <svg><use href="#down" /></svg
+            ></a>
+          </li>
+        </ol>
+        <div class="verified">
+          <svg><use href="#check" /></svg>Developer ID 签名 · 已通过 Apple
+          公证<span>构建 36</span
+          ><a href="https://github.com/CodyCodeAgent/xiaoman-page/releases/download/v3.2.0/SHA256SUMS"
+            >SHA-256 校验值 <svg><use href="#arrow" /></svg
+          ></a>
+        </div>
+      </div>
+    </section>
+    <section id="faq" class="faq wrap">
+      <div>
+        <p class="label">GOOD TO KNOW</p>
+        <h2>常见问题</h2>
+        <p class="support">
+          还有疑问？<a href="https://github.com/CodyCodeAgent/xiaoman-page/issues"
+            >查看反馈区 <svg><use href="#arrow" /></svg
+          ></a>
+        </p>
+      </div>
+      <div class="questions">
+        <details id="cost">
+          <summary>下载和使用小满，分别要花多少钱？</summary>
+          <p>
+            安装包可免费下载，使用需要联网和自己的百炼账户。文字、语音、主动问候及搜索可能产生费用，由阿里云按用量计费。请使用北京区普通
+            API Key，Coding Plan 专属密钥不适用。
+          </p>
+          <p>
+            应用运行且已配置密钥并启用记忆时，即使不聊天，人生模拟每天最多调用千问
+            6 次。开启「现实探索」后，人生系统合计每天最多 16
+            次，联网搜索另计。按 ⌘Q 退出可停止应用的后台请求。
+          </p>
+        </details>
+        <details id="sound">
+          <summary>可以我打字，她用语音回我吗？</summary>
+          <p>
+            可以。在「设置 →
+            音色」打开「文字消息用语音回复」，选择音色并保存。默认音色是清浅。语音回复不需要麦克风，实时通话需要。若只有语音失败，在「设置
+            → 模型连接」检查语音权限和额度。
+          </p>
+        </details>
+        <details>
+          <summary>怎么让小满留在桌面上？</summary>
+          <p>
+            在「设置 →
+            伙伴」打开「显示悬浮窗」，关掉主窗口就能看到她。拖动可以换位置，点小气泡打字，双击小满回到主窗口。关闭悬浮窗设置后，关窗会最小化到程序坞。
+          </p>
+        </details>
+        <details>
+          <summary>小满每天做的事是真的吗？</summary>
+          <p>
+            她是 AI
+            伙伴，工作、朋友和日常经历都属于虚拟故事。现实探索默认关闭。开启后，她可以查找真实作品，把愿意分享的发现写进「记忆册
+            →
+            探索手记」。搜索和公开目录偶尔不可用，手记可能暂时没有新内容，重要事实请核对来源。
+          </p>
+        </details>
+        <details id="privacy">
+          <summary>聊天、记忆和密钥存在哪里？</summary>
+          <p>
+            密钥存入这台 Mac
+            的钥匙串，聊天和记忆保存在本机。生成回答时，对话、相关记忆、通话音频及主动分享的画面会交给百炼处理。小满不会获取设备定位。
+          </p>
+          <p>
+            开启探索后，公开作品名或编号也可能发给 Wikidata、Apple 图书或 Apple
+            Music 核实。可在「设置 → 模型连接」关闭自主探索。本站不收集你的 API
+            Key，请勿在反馈区公开密钥和私人聊天。
+          </p>
+        </details>
+        <details id="verify">
+          <summary>如何确认下载的是公证版？</summary>
+          <p>
+            请使用本页或
+            <a href="https://github.com/CodyCodeAgent/xiaoman-page/releases/tag/v3.2.0">GitHub Releases</a>
+            中的安装包，核对下面的 SHA-256。若 macOS
+            提示应用损坏、无法验证或存在风险，请停止安装并重新核对来源。
+          </p>
+          <code>bebe06f7f46591c806f7cdb940303d685373828a220d3b980723c34bf4f153df</code>
+        </details>
+      </div>
+    </section>
+    <footer>
+      <div class="wrap">
+        <a class="brand" href="#home"
+          ><img src="assets/sprout.svg" alt="" width="32" height="32" />小满
+          <span>AI MATE</span></a
+        ><a href="#privacy">隐私说明</a><a href="https://github.com/CodyCodeAgent/xiaoman-page/releases">版本记录</a
+        ><a href="#home" class="back">回到顶部 ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
