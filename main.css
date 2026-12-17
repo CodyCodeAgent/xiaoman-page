@@ -1029,11 +1029,121 @@ footer .brand {
     animation: none !important;
   }
 }
-@media (min-width:791px){
-  header:before{content:"";position:absolute;z-index:-1;right:-4%;top:0;width:62%;height:125%;background:radial-gradient(ellipse 55% 64% at 54% 34%,#fffaf0db 12%,#fffaf0a6 55%,transparent 96%);pointer-events:none}
+@media (min-width: 791px) {
+  header:before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    right: -4%;
+    top: 0;
+    width: 62%;
+    height: 125%;
+    background: radial-gradient(
+      ellipse 55% 64% at 54% 34%,
+      #fffaf0db 12%,
+      #fffaf0a6 55%,
+      transparent 96%
+    );
+    pointer-events: none;
+  }
 }
-@media (max-width:790px){
-  .friend{margin-top:69px}
-  .bubble{top:-10%}
-  .cover{background-position:43% bottom}
+@media (max-width: 790px) {
+  .friend {
+    margin-top: 69px;
+  }
+  .bubble {
+    top: -10%;
+  }
+  .cover {
+    background-position: 43% bottom;
+  }
+}
+
+.talk {
+  padding-block: clamp(52px, 7vw, 92px);
+  display: grid;
+  grid-template-columns: 1fr 1.08fr;
+  align-items: center;
+  gap: 6%;
+  border-bottom: 1px solid var(--line);
+}
+.talk h2 {
+  font-size: clamp(27px, 3vw, 40px);
+}
+.talk .intro {
+  color: var(--soft);
+  margin: 18px 0 24px;
+}
+.samples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.samples button {
+  min-height: 44px;
+  border: 1px solid #c5d2be;
+  border-radius: 30px;
+  padding: 6px 17px;
+  color: var(--green);
+}
+.samples button:hover {
+  background: #e7eddd;
+}
+.samples button[aria-pressed="true"] {
+  color: white;
+  background: var(--green);
+  border-color: var(--green);
+}
+.exchange {
+  padding: clamp(20px, 3vw, 40px);
+  border-radius: 28px;
+  background: #edf1df;
+  display: grid;
+  align-content: space-between;
+  min-height: 290px;
+  gap: 22px;
+}
+#question,
+#response {
+  width: fit-content;
+  padding: 12px 18px;
+  line-height: 1.7;
+}
+#question {
+  margin-left: auto;
+  background: #30634d;
+  color: white;
+  border-radius: 20px 20px 4px 20px;
+}
+.answer {
+  display: flex;
+  align-items: start;
+  gap: 10px;
+  margin-top: 20px;
+}
+.answer img {
+  margin-top: 8px;
+}
+#response {
+  background: var(--paper);
+  border-radius: 4px 20px 20px;
+}
+.exchange small {
+  color: var(--soft);
+  margin: 0;
+  text-align: center;
+}
+@media (max-width: 790px) {
+  .talk {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .samples button {
+    font-size: 14px;
+    padding: 6px 11px;
+  }
+  .exchange {
+    min-height: 270px;
+    font-size: 15px;
+  }
 }

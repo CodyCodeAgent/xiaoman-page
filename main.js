@@ -15,6 +15,28 @@ pet.addEventListener("click", () => {
   timer = setTimeout(() => pet.classList.remove("patted"), 1700);
 });
 
+const examples = [
+  [byId("question").textContent, byId("response").textContent],
+  [
+    "上次说的建筑摄影，接着聊聊？",
+    "你说想拍倒影嘛。我有点好奇，雨后路面上的楼，会不会比水里的更有意思？",
+  ],
+  [
+    "怎么突然对建筑感兴趣了？",
+    "本来只想学怎么画光。看着看着，反倒想弄明白，同一扇窗早晚怎么会差那么多。",
+  ],
+];
+const choices = [...document.querySelectorAll(".samples button")];
+choices.forEach((button, i) => {
+  button.addEventListener("click", () => {
+    choices.forEach((item) =>
+      item.setAttribute("aria-pressed", String(item === button)),
+    );
+    byId("question").textContent = examples[i][0];
+    byId("response").textContent = examples[i][1];
+  });
+});
+
 const scenes = [
   [
     "drink",
@@ -31,7 +53,7 @@ const scenes = [
     "10:15",
     "桌面陪伴",
     "“你写你的，我画我的。”",
-    "关掉主窗口，小满会留在桌面一角。你埋头做事，她在旁边画两笔。想找她说句话，点开右下角的小气泡就好。",
+    "把小满拖到屏幕边上，她就只露出半张脸和一株小芽。鼠标停一会儿，她就探出身子。点开小气泡，和她聊两句。",
     "#f7ebd6",
   ],
   [
@@ -49,7 +71,7 @@ const scenes = [
     "15:30",
     "独立生活",
     "“今天想去巷口画那家小店。”",
-    "她是个自由插画师，有自己的作息、朋友和计划。你的建议可能成为她虚拟生活中的一个新爱好，也可能被她留到下次再试。",
+    "小满有自己的作息、朋友和计划。今天没画好的光影，可能让她明天想带相机出门。你推荐的书，她也可能先放一放。",
     "#f7e7d9",
   ],
   [

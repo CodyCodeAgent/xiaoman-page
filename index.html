@@ -72,8 +72,8 @@
           <span>AI MATE</span></a
         >
         <nav aria-label="主导航" id="nav">
-          <a href="#day">她的一天</a><a href="#guide">安装指南</a
-          ><a href="#faq">常见问题</a>
+          <a href="#talk">聊两句</a><a href="#day">她的一天</a
+          ><a href="#guide">安装指南</a><a href="#faq">常见问题</a>
         </nav>
         <a class="history" href="https://github.com/CodyCodeAgent/xiaoman-page/releases"
           >版本记录 <svg><use href="#arrow" /></svg
@@ -110,13 +110,13 @@
             我会记得你随口说过的小事。<br />你忙的时候，我就在旁边画画、看书。
           </p>
           <div class="actions">
-            <a class="cta" href="https://github.com/CodyCodeAgent/xiaoman-page/releases/download/v3.2.0/AI-Mate-macOS-arm64.zip"
+            <a class="cta" href="https://github.com/CodyCodeAgent/xiaoman-page/releases/download/v4.0.0/AI-Mate-macOS-arm64.zip"
               ><svg><use href="#apple" /></svg>下载 Mac 版</a
             ><a class="text-link" href="#guide"
               >如何安装 <svg><use href="#down" /></svg
             ></a>
           </div>
-          <p class="spec">v3.2.0 <i></i> macOS 14+ <i></i> Apple 芯片</p>
+          <p class="spec">v4.0.0 <i></i> macOS 14+ <i></i> Apple 芯片</p>
           <p class="key">
             需自备北京区千问 API Key，<a href="#cost">模型按量计费</a>
           </p>
@@ -153,6 +153,30 @@
         </div>
       </main>
     </div>
+    <section class="wrap talk" id="talk" aria-labelledby="talk-title">
+      <div>
+        <p class="label">XIAOMAN · 4.0.0</p>
+        <h2 id="talk-title">从一句话，慢慢熟悉</h2>
+        <p class="intro">
+          有时你想多聊两句，有时只想有个人听。<br />选一句，看看小满会怎么接。
+        </p>
+        <div class="samples" role="group" aria-label="选择对话示例">
+          <button aria-pressed="true">听我说说</button>
+          <button aria-pressed="false">接着聊</button>
+          <button aria-pressed="false">她的好奇心</button>
+        </div>
+      </div>
+      <div class="exchange">
+        <div aria-live="polite" aria-atomic="true">
+          <p id="question">今天有点累，你先听我说就好。</p>
+          <div class="answer">
+            <img src="assets/sprout.svg" width="32" height="32" alt="小满" />
+            <p id="response">嗯，我在听。</p>
+          </div>
+        </div>
+        <small>对话示例 · 实际回复由千问生成</small>
+      </div>
+    </section>
     <section id="day" class="day wrap">
       <div class="section-title">
         <p class="label">A DAY WITH XIAOMAN</p>
@@ -210,8 +234,8 @@
               在 Apple 芯片的 Mac 上解压 ZIP，将 AI Mate
               拖入「应用程序」并打开。系统需为 macOS 14 或更新版本。
             </p>
-            <a href="https://github.com/CodyCodeAgent/xiaoman-page/releases/download/v3.2.0/AI-Mate-macOS-arm64.zip"
-              >下载 v3.2.0 <svg><use href="#download" /></svg
+            <a href="https://github.com/CodyCodeAgent/xiaoman-page/releases/download/v4.0.0/AI-Mate-macOS-arm64.zip"
+              >下载 v4.0.0 <svg><use href="#download" /></svg
             ></a>
           </li>
           <li>
@@ -240,8 +264,8 @@
         </ol>
         <div class="verified">
           <svg><use href="#check" /></svg>Developer ID 签名 · 已通过 Apple
-          公证<span>构建 36</span
-          ><a href="https://github.com/CodyCodeAgent/xiaoman-page/releases/download/v3.2.0/SHA256SUMS"
+          公证<span>构建 40</span
+          ><a href="https://github.com/CodyCodeAgent/xiaoman-page/releases/download/v4.0.0/SHA256SUMS"
             >SHA-256 校验值 <svg><use href="#arrow" /></svg
           ></a>
         </div>
@@ -271,6 +295,23 @@
           </p>
         </details>
         <details id="sound">
+          <summary>已经装了旧版，怎么升级？</summary>
+          <p>
+            先备份重要数据。按 ⌘Q 完全退出小满，解压下载的 ZIP，用新的 AI
+            Mate.app
+            替换原来那一份，再重新打开。请保留原来的本机数据目录和钥匙串记录。首次打开时，macOS
+            可能会再次询问权限。
+          </p>
+        </details>
+        <details>
+          <summary>情感成长会改变什么？</summary>
+          <p>
+            你和小满从朋友开始。随着聊天和共同经历增加，她会慢慢放松，更愿意分享想法。你可以在「记忆册
+            →
+            共同回忆」查看关系变化，也可以请她暂停一个话题。恋爱路线需要你自己开启。
+          </p>
+        </details>
+        <details>
           <summary>可以我打字，她用语音回我吗？</summary>
           <p>
             可以。在「设置 →
@@ -282,14 +323,20 @@
           <summary>怎么让小满留在桌面上？</summary>
           <p>
             在「设置 →
-            伙伴」打开「显示悬浮窗」，关掉主窗口就能看到她。拖动可以换位置，点小气泡打字，双击小满回到主窗口。关闭悬浮窗设置后，关窗会最小化到程序坞。
+            伙伴」打开「显示悬浮窗」，关掉主窗口就能看到她。双击小满回到对话。关闭悬浮窗设置后，关窗会最小化到程序坞。
           </p>
         </details>
         <details>
-          <summary>小满每天做的事是真的吗？</summary>
+          <summary>怎么用桌面贴边，给工作区腾出空间？</summary>
+          <p>
+            把她拖到屏幕左边或右边松手，就会只露出半张脸和一株小芽。鼠标停一会儿，她会探出身子，点小气泡就能打字。沿边上下拖动可以换位置，向屏幕中间拖出就能恢复自由悬浮。下次打开悬浮窗，她还会留在上次停靠的地方。
+          </p>
+        </details>
+        <details>
+          <summary>小满的独立生活和现实探索有什么区别？</summary>
           <p>
             她是 AI
-            伙伴，工作、朋友和日常经历都属于虚拟故事。现实探索默认关闭。开启后，她可以查找真实作品，把愿意分享的发现写进「记忆册
+            伙伴，工作、朋友和日常经历都属于虚拟故事。她会参考自己的日程和经历来回答，也可能记错细节。现实探索默认关闭。开启后，她可以查找真实作品，把愿意分享的发现写进「记忆册
             →
             探索手记」。搜索和公开目录偶尔不可用，手记可能暂时没有新内容，重要事实请核对来源。
           </p>
@@ -310,11 +357,11 @@
           <summary>如何确认下载的是公证版？</summary>
           <p>
             请使用本页或
-            <a href="https://github.com/CodyCodeAgent/xiaoman-page/releases/tag/v3.2.0">GitHub Releases</a>
+            <a href="https://github.com/CodyCodeAgent/xiaoman-page/releases/tag/v4.0.0">GitHub Releases</a>
             中的安装包，核对下面的 SHA-256。若 macOS
             提示应用损坏、无法验证或存在风险，请停止安装并重新核对来源。
           </p>
-          <code>bebe06f7f46591c806f7cdb940303d685373828a220d3b980723c34bf4f153df</code>
+          <code>532fc0a17d195faf200f5e0177f2a8c637e1614cd531e90fe43ea744635d55a4</code>
         </details>
       </div>
     </section>
